@@ -16,7 +16,7 @@ to upload files to Amazon S3 (or an S3-compatible block storage
 provider supported by the `boto` library).
 
 Regardless of the backend you choose, you can configure the maximum
-size of individual uploaded files using the `MAX_FILE_UPLOAD_SIZE`
+size of individual uploaded files using the `MAX_FILE_UPLOAD_SIZE_MIB`
 [server setting](../production/settings.md). Setting it to 0 disables
 file uploads, and hides the UI for uploading files from the web and
 desktop apps.

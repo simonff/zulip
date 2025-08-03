@@ -122,9 +122,9 @@ class FileUploadTest(UploadSerializeMixin, ZulipTestCase):
         fp = StringIO("bah!")
         fp.name = "a.txt"
 
-        # Use MAX_FILE_UPLOAD_SIZE of 0, because the next increment
+        # Use MAX_FILE_UPLOAD_SIZE_MIB of 0, because the next increment
         # would be 1MB.
-        with self.settings(MAX_FILE_UPLOAD_SIZE=0):
+        with self.settings(MAX_FILE_UPLOAD_SIZE_MIB=0):
             result = self.client_post("/json/user_uploads", {"f1": fp})
         self.assert_json_error(
             result,
@@ -142,7 +142,7 @@ class FileUploadTest(UploadSerializeMixin, ZulipTestCase):
         realm = get_realm("zulip")
         realm.plan_type = Realm.PLAN_TYPE_LIMITED
         realm.save()
-        with self.settings(MAX_FILE_UPLOAD_SIZE=0):
+        with self.settings(MAX_FILE_UPLOAD_SIZE_MIB=0):
             result = self.client_post("/json/user_uploads", {"f1": fp})
         self.assert_json_error(
             result,

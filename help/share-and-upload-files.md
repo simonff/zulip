@@ -122,7 +122,7 @@ The Zulip Cloud Free [plan](https://zulip.com/plans/#cloud) includes a total of
 5 GB of file storage. Each uploaded file can be up to 10 MB.
 
 In organizations on a self-hosted server, server administrators can configure
-the maximum size for uploaded files via the `MAX_FILE_UPLOAD_SIZE`
+the maximum size for uploaded files via the `MAX_FILE_UPLOAD_SIZE_MIB`
 [server setting][system-settings]. Setting it to 0 disables file uploads, and
 hides the UI for uploading files from the web and desktop apps.
 

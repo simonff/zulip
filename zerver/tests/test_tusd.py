@@ -204,7 +204,7 @@ class TusdPreCreateTest(ZulipTestCase):
         result_json = result.json()
         self.assertTrue(result_json["ChangeFileInfo"]["ID"].endswith("/some-thing-...-like-this"))
 
-    @override_settings(MAX_FILE_UPLOAD_SIZE=1)  # In MB
+    @override_settings(MAX_FILE_UPLOAD_SIZE_MIB=1)  # In MB
     def test_file_too_big_failure(self) -> None:
         self.login("hamlet")
         request = self.request()
@@ -226,7 +226,7 @@ class TusdPreCreateTest(ZulipTestCase):
         )
         self.assertEqual(result_json["RejectUpload"], True)
 
-    @override_settings(MAX_FILE_UPLOAD_SIZE=1)  # In MB
+    @override_settings(MAX_FILE_UPLOAD_SIZE_MIB=1)  # In MB
     def test_file_too_big_failure_limited(self) -> None:
         self.login("hamlet")
         request = self.request()

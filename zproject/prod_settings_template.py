@@ -824,9 +824,9 @@ LOCAL_UPLOADS_DIR = "/home/zulip/uploads"
 # S3_SKIP_CHECKSUM = False
 
 ## Maximum allowed size of uploaded files, in megabytes. Set
-## MAX_FILE_UPLOAD_SIZE to 0 to disable file uploads completely
+## MAX_FILE_UPLOAD_SIZE_MIB to 0 to disable file uploads completely
 ## (including hiding upload-related options from UI).
-# MAX_FILE_UPLOAD_SIZE = 100
+# MAX_FILE_UPLOAD_SIZE_MIB = 100
 
 ## Controls whether name changes are completely disabled for this
 ## installation.  This is useful when you're syncing names from an

@@ -1099,15 +1099,15 @@ class Realm(models.Model):
     def get_max_file_upload_size_mebibytes(self) -> int:
         plan_type = self.plan_type
         if plan_type == Realm.PLAN_TYPE_SELF_HOSTED:
-            return settings.MAX_FILE_UPLOAD_SIZE
+            return settings.MAX_FILE_UPLOAD_SIZE_MIB
         elif plan_type == Realm.PLAN_TYPE_LIMITED:
-            return min(10, settings.MAX_FILE_UPLOAD_SIZE)
+            return min(10, settings.MAX_FILE_UPLOAD_SIZE_MIB)
         elif plan_type in [
             Realm.PLAN_TYPE_STANDARD,
             Realm.PLAN_TYPE_STANDARD_FREE,
             Realm.PLAN_TYPE_PLUS,
         ]:
-            return min(1024, settings.MAX_FILE_UPLOAD_SIZE)
+            return min(1024, settings.MAX_FILE_UPLOAD_SIZE_MIB)
         else:
             raise AssertionError("Invalid plan type")
 

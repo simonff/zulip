@@ -171,7 +171,7 @@ S3_SKIP_CHECKSUM: bool = False
 LOCAL_UPLOADS_DIR: str | None = None
 LOCAL_AVATARS_DIR: str | None = None
 LOCAL_FILES_DIR: str | None = None
-MAX_FILE_UPLOAD_SIZE = 100
+MAX_FILE_UPLOAD_SIZE_MIB = 100
 # How many GB an organization on a paid plan can upload per user,
 # on zulipchat.com.
 UPLOAD_QUOTA_PER_USER_GB = 5

@@ -439,7 +439,7 @@ _Released 2025-03-20_
 - You can now see a channel's full description by hovering the inline
   description in the top-navbar area.
 - Added support for uploading arbitrarily large files using the TUS
-  chunked-upload protocol. The existing `MAX_FILE_UPLOAD_SIZE` setting
+  chunked-upload protocol. The existing `MAX_FILE_UPLOAD_SIZE_MIB` setting
   will need to updated for most self-hosted installations; see the
   upgrade notes below.
 - Added a new server-to-server Zoom integration, which is much more
@@ -683,7 +683,7 @@ _Released 2025-03-20_
   or pointed it at a private channel.
 - This release adds support for uploading arbitrarily large
   files. Because prior releases wrote the old default value of 25 (MB)
-  for the `MAX_FILE_UPLOAD_SIZE` setting into `/etc/zulip/settings.py`
+  for the `MAX_FILE_UPLOAD_SIZE_MIB` setting into `/etc/zulip/settings.py`
   during installation, you'll want to consider increasing that. The
   default value for new installations is 100. Since there is no
   technical limit, we recommend considering how much storage you

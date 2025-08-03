@@ -221,7 +221,7 @@ DIRECT MESSAGES to [start a DM]({starting_a_new_direct_message_help_url}).
             user_list_help_url="/help/user-list",
             cloud_plans_url="/plans/",
             file_upload_limits_help_url="/help/share-and-upload-files#file-upload-limits",
-            max_file_upload_size=settings.MAX_FILE_UPLOAD_SIZE,
+            max_file_upload_size=settings.MAX_FILE_UPLOAD_SIZE_MIB,
         ),
     ),
     ZulipUpdateAnnouncement(
